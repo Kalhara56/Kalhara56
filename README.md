@@ -21,11 +21,9 @@
 ```javascript
 const Kalhara = {
   name     : "Himasha Kalhara",
-  role     : " Full Stack Enthusiast",
+  role     : " Full Stack Developer",
   email    : "himashakalhara230@gmail.com",
   learning : ["Java", "Full Stack Development"],
-  passion  : ["Branding", "Digital Art", "Creative Storytelling"],
-  tools    : ["Photoshop", "Illustrator", "Canva"],
   funFact  : "I design by day & write code by night 🌙"
 };
 ```
