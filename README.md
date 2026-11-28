@@ -69,13 +69,7 @@ const Kalhara = {
 
 ---
 
-## 📈 Contribution Graph
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kalhara56&theme=redical&hide_border=true" />
-</div>
-
----
 
 ## 🎨 Design Skills
 
