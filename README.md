@@ -86,13 +86,3 @@ const Kalhara = {
 </div>
 
 ---
-
-<div align="center">
-
-### 💬 *"Design is intelligence made visible. Code makes it real."*
-
-⭐️ From [Kalhara56](https://github.com/Kalhara56) — don't forget to star your favourite repos!
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=f97316&height=100&section=footer"/>
-
-</div>
